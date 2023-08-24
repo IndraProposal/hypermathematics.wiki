@@ -2,6 +2,8 @@ Welcome to the hypermathematics wiki!
 
 This wiki provides a structured approach to exploring Hypermathematics, starting with foundational concepts and gradually building towards more advanced topics. It also includes sections on applications, future directions, and ethical considerations, making it suitable for a wide audience, from students and researchers to professionals interested in the intersection of mathematics, physics, and philosophy.
 
+
+
 # Preface
 
 ## Introduction to Hypermathematics
