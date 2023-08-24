@@ -17,9 +17,9 @@ Whether you are a student, researcher, educator, or enthusiast, this book offers
 
 We invite you to embark on this exciting journey into the world of hypermathematics, where the boundaries of conventional mathematics are expanded, and new horizons are explored.
 
----
 
-# Part I: Foundations**
+
+# **Part I: Foundations**
 
 ## **Chapter 1: Introduction to Mathematics**
 
